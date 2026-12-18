@@ -1,0 +1,20 @@
+{
+  "name": "Small Hours",
+  "homepage": "https://shortfuse-arcade.itch.io/lantern-fm",
+  "ports": [
+    {
+      "name": "Lantern.FM",
+      "version": "1.0.1",
+      "url": "https://github.com/pokesmot116/small-hours-releases/releases/download/lantern-1.0.1/LanternFM-1.0.1-Mixtape.zip",
+      "sha256": "e134bb47763fcaaf862dc2e5e1edc9b7f7af492c1998f039414ce2cbfa3f87a3",
+      "size": 71918,
+      "categories": ["music"],
+      "status": "playable",
+      "porter": "ShortFuse Arcade",
+      "upstream": "https://shortfuse-arcade.itch.io/lantern-fm",
+      "image": "https://raw.githubusercontent.com/pokesmot116/small-hours-releases/main/images/lanternfm.png",
+      "notes": "A pocket ambient radio: endless, never-repeating music over a pixel-art aurora lake that follows your clock. 8 stations; leave it on or play along. Headphones sound best (START then SELECT for speaker mode). About 3 hours on a full charge. Free; tips welcome at shortfuse-arcade.itch.io/lantern-fm",
+      "keep": ["App/LanternFM/stations.txt"]
+    }
+  ]
+}
