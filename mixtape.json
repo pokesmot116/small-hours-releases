@@ -10,7 +10,7 @@
       "size": 71918,
       "categories": ["app", "music"],
       "status": "playable",
-      "porter": "ShortFuse Arcade",
+      "porter": ["ShortFuse Arcade"],
       "upstream": "https://shortfuse-arcade.itch.io/lantern-fm",
       "image": "https://raw.githubusercontent.com/pokesmot116/small-hours-releases/main/images/lanternfm.png",
       "notes": "A pocket ambient radio: endless, never-repeating music over a pixel-art aurora lake that follows your clock. 8 stations; leave it on or play along. Headphones sound best (START then SELECT for speaker mode). About 3 hours on a full charge. Free; tips welcome at shortfuse-arcade.itch.io/lantern-fm",
