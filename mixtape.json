@@ -8,7 +8,7 @@
       "url": "https://github.com/pokesmot116/small-hours-releases/releases/download/lantern-1.0.1/LanternFM-1.0.1-Mixtape.zip",
       "sha256": "e134bb47763fcaaf862dc2e5e1edc9b7f7af492c1998f039414ce2cbfa3f87a3",
       "size": 71918,
-      "categories": ["music"],
+      "categories": ["app", "music"],
       "status": "playable",
       "porter": "ShortFuse Arcade",
       "upstream": "https://shortfuse-arcade.itch.io/lantern-fm",
